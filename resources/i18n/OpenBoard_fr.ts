@@ -1392,6 +1392,79 @@ Voulez-vous continuer quand-même ?   </translation>
     </message>
 </context>
 <context>
+    <name>ShapeActions</name>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="23"/>
+        <source>Ellipse</source>
+        <translation>Ellipse</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="26"/>
+        <source>Draw an Ellipse</source>
+        <translation>Tracer une ellipse</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="39"/>
+        <source>Polygon</source>
+        <translation>Polygone</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="42"/>
+        <source>Draw a Polygon</source>
+        <translation>Tracer un polygone</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="55"/>
+        <source>Circle</source>
+        <translation>Cercle</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="58"/>
+        <source>Draw a Circle</source>
+        <translation>Tracer un cercle</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="71"/>
+        <source>Rectangle</source>
+        <translation>Rectangle</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="74"/>
+        <source>Draw a Rectangle</source>
+        <translation>Tracer un rectangle</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="87"/>
+        <source>Square</source>
+        <translation>Carré</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="90"/>
+        <source>Draw a Square</source>
+        <translation>Tracer un carré</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="103"/>
+        <source>Line</source>
+        <translation>Trait</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="106"/>
+        <source>Draw Lines</source>
+        <translation>Tracer une ligne droite</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="119"/>
+        <source>Regular Polygon</source>
+        <translation>Polygone régulier</translation>
+    </message>
+    <message>
+        <location filename="../forms/shapeActions.ui" line="122"/>
+        <source>Draw a regular polygon</source>
+        <translation>Tracer un polygone régulier</translation>
+    </message>
+</context>
+<context>
     <name>TabWidget</name>
     <message>
         <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="124"/>
@@ -1551,32 +1624,32 @@ Le répertoire de données configuré sera de nouveau utilisé au prochain déma
 <context>
     <name>UBBoardController</name>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1232"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1255"/>
         <source>Downloading content %1 failed</source>
         <translation>Erreur de téléchargement du contenu %1</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1241"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1264"/>
         <source>Download finished</source>
         <translation>Téléchargement terminé</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1476"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1499"/>
         <source>Unknown tool type %1</source>
         <translation>Type d&apos;outil inconnu %1</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="2665"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="2683"/>
         <source>Add Item</source>
         <translation>Ajouter un élément</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="2667"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="2685"/>
         <source>All Supported (%1)</source>
         <translation>Tous (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1521"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1544"/>
         <source>Unknown content type %1</source>
         <translation>Type de contenu inconnu (%1)</translation>
     </message>
@@ -1585,28 +1658,28 @@ Le répertoire de données configuré sera de nouveau utilisé au prochain déma
         <translation type="vanished">Page %1 supprimée</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1330"/>
-        <location filename="../../src/board/UBBoardController.cpp" line="1369"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1353"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1392"/>
         <source>Add file operation failed: file copying error</source>
         <translation>Echec d&apos;ajout de document : erreur de copie</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="111"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="113"/>
         <source>Group</source>
         <translation>Grouper</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="112"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="114"/>
         <source>Ungroup</source>
         <translation>Dégrouper</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="558"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="576"/>
         <source>Saving document...</source>
         <translation>Sauvegarde du document...</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="564"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="582"/>
         <source>Document has just been saved...</source>
         <translation>Le document vient d&apos;être sauvegardé...</translation>
     </message>
@@ -1615,17 +1688,17 @@ Le répertoire de données configuré sera de nouveau utilisé au prochain déma
         <translation type="vanished">Supression de la page %1</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="368"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="381"/>
         <source>Color</source>
         <translation>Couleur</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1489"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1512"/>
         <source>Untitled</source>
         <translation>Sans titre</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1516"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1539"/>
         <source>Could not find document.</source>
         <translation>Le document est introuvable.</translation>
     </message>
@@ -1633,12 +1706,12 @@ Le répertoire de données configuré sera de nouveau utilisé au prochain déma
 <context>
     <name>UBBoardPaletteManager</name>
     <message>
-        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="886"/>
+        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="884"/>
         <source>Error Adding Image to Library</source>
         <translation>Erreur lors de l&apos;ajout d&apos;images à la bibliothèque</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="881"/>
+        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="879"/>
         <source>CapturedImage</source>
         <translation>Image capturée</translation>
     </message>
@@ -1653,12 +1726,12 @@ Le répertoire de données configuré sera de nouveau utilisé au prochain déma
 <context>
     <name>UBBoardView</name>
     <message>
-        <location filename="../../src/board/UBBoardView.cpp" line="1806"/>
+        <location filename="../../src/board/UBBoardView.cpp" line="1843"/>
         <source>Is it for Board or Widget ?</source>
         <translation>Est-ce pour le tableau ou le widget ?</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardView.cpp" line="1807"/>
+        <location filename="../../src/board/UBBoardView.cpp" line="1844"/>
         <source>Are you trying to drop the object(s) inside the widget ?</source>
         <translation>Essayez-vous de déposer l’objet à l’intérieur du widget ?</translation>
     </message>
@@ -1812,114 +1885,129 @@ Le répertoire de données configuré sera de nouveau utilisé au prochain déma
 <context>
     <name>UBDocumentController</name>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3122"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3142"/>
         <source>Open Supported File</source>
         <translation>Ouvrir un fichier compatible</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1872"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1888"/>
         <source>New Folder</source>
         <translation>Nouveau dossier</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2044"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2062"/>
         <source>Add Folder of Images</source>
         <translation>Ajouter un dossier d&apos;images</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2045"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2063"/>
         <source>Add Images</source>
         <translation>Ajouter des images</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2046"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2064"/>
         <source>Add Pages from File</source>
         <translation>Ajouter des pages depuis un fichier</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2357"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2369"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3223"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2378"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2391"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3243"/>
         <source>Opening document in Board. Please wait...</source>
         <translation>Ouverture du document en mode Tableau. Veuillez patienter...</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2375"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3229"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2400"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3246"/>
         <source>Document opened successfully</source>
         <translation>Document ouvert avec succès</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2429"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2455"/>
         <source>Duplicating Document %1</source>
         <translation>Copie du document %1 en cours</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2433"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2459"/>
         <source>Document %1 copied</source>
         <translation>Document %1 copié</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3050"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3137"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3070"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3157"/>
         <source>Importing file %1...</source>
         <translation>Importation du fichier %1...</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3059"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3154"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3079"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3174"/>
         <source>Failed to import file ... </source>
         <translation>Impossible d&apos;importer le fichier ...</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3079"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3099"/>
         <source>Import all Images from Folder</source>
         <translation>Importer toutes les images d&apos;un dossier</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3619"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3620"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3640"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3641"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3390"/>
+        <source>OpenBoard cannot find any page in this document. If the problem persists, contact your administrator.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3391"/>
+        <source>OpenBoard cannot find any page in this document. If the problem persists, contact your administrator (%1).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3393"/>
+        <source>Pages not found</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3670"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3671"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3691"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3692"/>
         <source>Delete</source>
         <translation>Supprimer</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3634"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3635"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3646"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3647"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3685"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3686"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3697"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3698"/>
         <source>Empty</source>
         <translation>Vider</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1780"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3594"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3595"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3615"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3616"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3651"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3652"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1796"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3645"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3646"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3666"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3667"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3702"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3703"/>
         <source>Trash</source>
         <translation>Corbeille</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3333"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3360"/>
         <source>Open Document</source>
         <translation>Ouvrir le document</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3389"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3440"/>
         <source>Add all Images to Document</source>
         <translation>Ajouter toutes les images au document</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3390"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3441"/>
         <source>All Images (%1)</source>
         <translation>Toutes les images (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3411"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3462"/>
         <source>Selection does not contain any image files!</source>
         <translation>La sélection ne contient aucune image !</translation>
     </message>
@@ -1928,22 +2016,22 @@ Le répertoire de données configuré sera de nouveau utilisé au prochain déma
         <translation type="vanished">Page %1</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3100"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3120"/>
         <source>Folder does not contain any image files</source>
         <translation>Le dossier ne contient pas d&apos;image</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1781"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1797"/>
         <source>Untitled Documents</source>
         <translation>Documents sans titre</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3334"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3361"/>
         <source>The document &apos;%1&apos; has been generated with a newer version of OpenBoard (%2). By opening it, you may lose some information. Do you want to proceed?</source>
         <translation>Le document &apos;%1&apos; a été créé avec une nouvelle version d&apos;OpenBoard (%2). En l&apos;ouvrant vous pourriez perdre des informations. Voulez-vous continuer ?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/document/UBDocumentController.cpp" line="2419"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2445"/>
         <source>duplicated %1 page</source>
         <comment>duplicated %1 pages</comment>
         <translation>
@@ -1972,87 +2060,87 @@ Le répertoire de données configuré sera de nouveau utilisé au prochain déma
         <translation type="vanished">Actualisation des aperçus du mode Documents (%1/%2)</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2476"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2502"/>
         <source>Complete deletion of %1 documents/folders</source>
         <translation>Suppression définitive de %1 documents/dossiers</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2477"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2503"/>
         <source>You are about to permanantly delete %1 documents and/or folders. Are you sure ?</source>
         <translation>Vous êtes sur le point de supprimer définitivement %1 documents et/ou dossiers. Êtes-vous sûr(e) ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2561"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2587"/>
         <source>Complete deletion of folder &quot;%1&quot;</source>
         <translation>Suppression définitive du dossier %1</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2562"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2588"/>
         <source>You are about to permanantly delete folder &quot;%1&quot;. Are you sure ?</source>
         <translation>Vous êtes sur le point de supprimer définitivement le dossier %1. Êtes-vous sûr(e) ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2567"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2593"/>
         <source>Complete deletion of document &quot;%1&quot;</source>
         <translation>Supression définitive du document %1</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2568"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2594"/>
         <source>You are about to permanantly delete document &quot;%1&quot;. Are you sure ?</source>
         <translation>Vous êtes sur le point de supprimer définitivement le document %1. Êtes-vous sûr(e) ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2585"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2611"/>
         <source>Emptying My Documents</source>
         <translation>Vider Mes Documents</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2586"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2612"/>
         <source>You are about to entirely empty the folder &quot;My Documents&quot;. All your documents will be moved to trash. Are you sure ?</source>
         <translation>Vous êtes sur le point de vider complètement le dossier &quot;Mes Documents&quot;. Tous vos documents seront déplacés dans la corbeille. Êtes-vous sûr(e) ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2622"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2648"/>
         <source>Emptying Trash</source>
         <translation>Vider la corbeille</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2623"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2649"/>
         <source>You are about to entirely empty the trash. All documents and folders in it will be permanently deleted. Are you sure ?</source>
         <translation>Vous êtes sur le point de vider complètement la corbeille. Tous les documents et dossiers à l’intérieur seront supprimés définitivement. Êtes-vous sûr(e) ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2639"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2665"/>
         <source>Moving %1 elements to trash</source>
         <translation>Déplacer %1 éléments dans la corbeille</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2640"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2666"/>
         <source>You are about to move %1 documents and/or folders to trash. Are you sure ?</source>
         <translation>Vous êtes sur le point de déplacer %1 documents à la corbeille. Êtes-vous sûr(e) ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2648"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2674"/>
         <source>Move folder &quot;%1&quot;to trash</source>
         <translation>Déplacer le dossier &quot;%1&quot; dans la corbeille</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2649"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2675"/>
         <source>You are about to move folder &quot;%1&quot; to trash. Are you sure ?</source>
         <translation>Vous êtes sur le point de déplacer le dossier «%1» dans la corbeille. Êtes-vous sûr(e) ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2655"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2681"/>
         <source>Move document &quot;%1&quot;to trash</source>
         <translation>Déplacer le document &quot;%1&quot; à la corbeille</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2656"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2682"/>
         <source>You are about to move document &quot;%1&quot; to trash. Are you sure ?</source>
         <translation>Vous êtes sur le point de déplacer le document &quot;%1&quot; à la corbeille. Êtes-vous sûr(e) ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3010"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3030"/>
         <source>Open Supported File(s)</source>
         <translation>Ouvrir le(s) fichier(s) supporté(s)</translation>
     </message>
@@ -2089,29 +2177,29 @@ Le répertoire de données configuré sera de nouveau utilisé au prochain déma
         <translation>Vous êtes sur le point de supprimer la page %1 du document &quot;%2&quot;. Êtes-vous sûr(e) ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="482"/>
-        <location filename="../../src/document/UBDocument.cpp" line="606"/>
+        <location filename="../../src/document/UBDocument.cpp" line="493"/>
+        <location filename="../../src/document/UBDocument.cpp" line="615"/>
         <source>Scanning page %1 of %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="516"/>
+        <location filename="../../src/document/UBDocument.cpp" line="527"/>
         <source>Scan terminated</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="649"/>
-        <location filename="../../src/document/UBDocument.cpp" line="689"/>
+        <location filename="../../src/document/UBDocument.cpp" line="658"/>
+        <location filename="../../src/document/UBDocument.cpp" line="698"/>
         <source>Scan completed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="751"/>
+        <location filename="../../src/document/UBDocument.cpp" line="772"/>
         <source>Wait for the document scan to finish</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="761"/>
+        <location filename="../../src/document/UBDocument.cpp" line="782"/>
         <source>Document scan finished</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2192,17 +2280,17 @@ Le répertoire de données configuré sera de nouveau utilisé au prochain déma
         <translation type="vanished">Accepter</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="105"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="106"/>
         <source>Replace</source>
         <translation>Remplacer</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="106"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="107"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="183"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="184"/>
         <source>The name %1 is allready used.
 Keeping this name will replace the document.
 Providing a new name will create a new document.</source>
@@ -2211,22 +2299,22 @@ ATTENTION : En gardant ce nom, l&apos;ancien document sera écrasé par le nouve
 Un nouveau nom vous permettra de conserver l&apos;ancien document.</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="104"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="105"/>
         <source>Rename</source>
         <translation>Renommer</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="131"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="132"/>
         <source>Replace all</source>
         <translation>Remplacer tout</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="132"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="133"/>
         <source>Skip</source>
         <translation>Ignorer</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="133"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="134"/>
         <source>Skip all</source>
         <translation>Ignorer tout</translation>
     </message>
@@ -2234,12 +2322,12 @@ Un nouveau nom vous permettra de conserver l&apos;ancien document.</translation>
 <context>
     <name>UBDocumentTreeModel</name>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="384"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="385"/>
         <source>My documents</source>
         <translation>Mes documents</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="388"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="389"/>
         <source>Trash</source>
         <translation>Corbeille</translation>
     </message>
@@ -2254,7 +2342,7 @@ Un nouveau nom vous permettra de conserver l&apos;ancien document.</translation>
 <context>
     <name>UBDocumentTreeView</name>
     <message numerus="yes">
-        <location filename="../../src/document/UBDocumentController.cpp" line="1576"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1592"/>
         <source>%1 pages copied</source>
         <translation>
             <numerusform>%1 page copiée</numerusform>
@@ -2270,7 +2358,7 @@ Un nouveau nom vous permettra de conserver l&apos;ancien document.</translation>
         <translation type="vanished">Voulez-vous vraiment supprimer le(s) élément(s) sélectionné(s) ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1567"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1583"/>
         <source>Copying page %1/%2</source>
         <translation>Copie de la page %1/%2 en cours</translation>
     </message>
@@ -2693,27 +2781,27 @@ Un nouveau nom vous permettra de conserver l&apos;ancien document.</translation>
 <context>
     <name>UBGraphicsItemDelegate</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="782"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="825"/>
         <source>Locked</source>
         <translation>Verrouillé</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="789"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="832"/>
         <source>Visible on Extended Screen</source>
         <translation>Visible sur l&apos;écran étendu</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="805"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="848"/>
         <source>Set as background</source>
         <translation>Mettre en fond de page</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="815"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="858"/>
         <source>Web Inspector</source>
         <translation>Inspecteur Web</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="797"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="840"/>
         <source>Hide on Extended Screen when selected</source>
         <translation>Cacher sur l’écran étendu quand sélectionné</translation>
     </message>
@@ -3051,22 +3139,21 @@ Voulez-vous ignorer les erreurs pour ce serveur ?</translation>
         <translation>Récupéré - %1</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="574"/>
         <source>Broken - %1</source>
-        <translation>Endommagé - %1</translation>
+        <translation type="vanished">Endommagé - %1</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="740"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="742"/>
         <source>(copy)</source>
         <translation>(copie)</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="1123"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="1142"/>
         <source>Document Repository Loss</source>
         <translation>Accès perdu vers le répertoire des documents</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="1123"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="1142"/>
         <source>OpenBoard has lost access to the document repository &apos;%1&apos;. Unfortunately the application must shut down to avoid data corruption. Latest changes may be lost as well.</source>
         <translation>OpenBoard a perdu l&apos;accès au répertoire des documents &apos;%1&apos;. Malheureusement, l&apos;application sera fermée afin d&apos;éviter la corruption des données. Les dernières modifications pourraient être également perdues.</translation>
     </message>
@@ -3087,31 +3174,31 @@ Voulez-vous ignorer les erreurs pour ce serveur ?</translation>
 <context>
     <name>UBPlatformUtils</name>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="476"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="510"/>
         <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="446"/>
         <source>English</source>
         <translation>Anglais</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="477"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="511"/>
         <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="447"/>
         <source>Russian</source>
         <translation>Russe</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="478"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="512"/>
         <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="450"/>
         <source>German</source>
         <translation>Allemand</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="479"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="513"/>
         <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="448"/>
         <source>French</source>
         <translation>Français</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="480"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="514"/>
         <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="449"/>
         <source>Swiss French</source>
         <translation>Français suisse</translation>
@@ -3120,77 +3207,77 @@ Voulez-vous ignorer les erreurs pour ce serveur ?</translation>
 <context>
     <name>UBPodcastController</name>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="406"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="408"/>
         <source>Failed to start encoder ...</source>
         <translation>Échec du démarrage de l&apos;encodeur...</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="411"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="413"/>
         <source>No Podcast encoder available ...</source>
         <translation>Aucun encodeur disponible.pour le podcast...</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="549"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="551"/>
         <source>Part %1</source>
         <translation>Partie %1</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="751"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="755"/>
         <source>on your desktop ...</source>
         <translation>sur le bureau ...</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="755"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="759"/>
         <source>in folder %1</source>
         <translation>dans le dossier %1</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="758"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="762"/>
         <source>Podcast created %1</source>
         <translation>Podcast créé %1</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="777"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="781"/>
         <source>Podcast recording error (%1)</source>
         <translation>Erreur d&apos;enregistrement du podcast (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="936"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="940"/>
         <source>Default Audio Input</source>
         <translation>Entrée audio par défaut</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="939"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="943"/>
         <source>No Audio Recording</source>
         <translation>Pas d&apos;enregistrement audio</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="978"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="982"/>
         <source>Small</source>
         <translation>Petit</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="979"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="983"/>
         <source>Medium</source>
         <translation>Moyen</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="980"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="984"/>
         <source>Full</source>
         <translation>Maximum</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="1015"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="1019"/>
         <source>Publish to Intranet</source>
         <translation>Publier sur l&apos;intranet</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="1022"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="1026"/>
         <source>Publish to Youtube</source>
         <translation>Publier sur Youtube</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="378"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="380"/>
         <source>OpenBoard Cast</source>
         <translation>OpenBoard Cast</translation>
     </message>
@@ -3257,7 +3344,7 @@ Voulez-vous ignorer les erreurs pour ce serveur ?</translation>
 <context>
     <name>UBSettings</name>
     <message>
-        <location filename="../../src/core/UBSettings.cpp" line="1393"/>
+        <location filename="../../src/core/UBSettings.cpp" line="1394"/>
         <source>My Movies</source>
         <translation>Mes films</translation>
     </message>
@@ -3279,6 +3366,7 @@ Voulez-vous ignorer les erreurs pour ce serveur ?</translation>
         <location filename="../../src/core/UBShortcutManager.cpp" line="171"/>
         <location filename="../../src/core/UBShortcutManager.cpp" line="190"/>
         <location filename="../../src/core/UBShortcutManager.cpp" line="193"/>
+        <location filename="../../src/domain/shapes/UBShapeFactory.cpp" line="63"/>
         <source>Stylus Palette</source>
         <translation>Barre du stylet</translation>
     </message>
@@ -3466,6 +3554,45 @@ Voulez-vous ignorer les erreurs pour ce serveur ?</translation>
         <location filename="../../src/gui/UBStartupHintsPalette.cpp" line="69"/>
         <source>Visible next time</source>
         <translation>Visible la prochaine fois</translation>
+    </message>
+</context>
+<context>
+    <name>UBStylePalette</name>
+    <message>
+        <location filename="../../src/gui/shapes/UBStylePalette.cpp" line="151"/>
+        <location filename="../../src/gui/shapes/UBStylePalette.cpp" line="181"/>
+        <source>Marker Color</source>
+        <translation>Couleur du surligneur</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/shapes/UBStylePalette.cpp" line="155"/>
+        <source>Line Color</source>
+        <translation>Couleur du trait</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/shapes/UBStylePalette.cpp" line="175"/>
+        <source>Pen Color</source>
+        <translation>Couleur du stylet</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/shapes/UBStylePalette.cpp" line="187"/>
+        <source>Shape Color</source>
+        <translation>Couleur du contour</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/shapes/UBStylePalette.cpp" line="336"/>
+        <source>Line style</source>
+        <translation>Style du trait</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/shapes/UBStylePalette.cpp" line="384"/>
+        <source>Fill color</source>
+        <translation>Couleur de remplissage</translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/shapes/UBStylePalette.cpp" line="413"/>
+        <source>Preview</source>
+        <translation>Aperçu</translation>
     </message>
 </context>
 <context>
@@ -3714,7 +3841,7 @@ Veuillez redémarrer l&apos;application pour accéder aux documents mis à jour.
 <context>
     <name>UBZLayerController</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsScene.cpp" line="204"/>
+        <location filename="../../src/domain/UBGraphicsScene.cpp" line="206"/>
         <source>Bottom layer limit reached</source>
         <translation>Limite de couche inférieure atteinte</translation>
     </message>
